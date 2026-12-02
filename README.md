@@ -1,6 +1,6 @@
 # Hi, I'm Jen 👋
 
-Senior Product Manager at [Weave Education](https://www.weaveeducation.com/), where I build higher-ed SaaS for accreditation and assessment.
+Senior Product Manager at [Weave Education](https://www.weaveaccreditation.com/), where I build higher-ed SaaS for accreditation and assessment.
 
 - 🔭 Building AI-enabled products that help institutions revise and polish accreditation reports
 - 🎓 Background in institutional research, assessment, and accreditation (SUNY Cobleskill, Schenectady County Community College)
